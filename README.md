@@ -1,71 +1,109 @@
-# 🍕 Pizzeria - Application de Commande et Gestion de Pizzeria
+🍕 Pizzeria App - Application Mobile Flutter
 
-## 🌟 Aperçu du Projet
+Ce projet a été développé dans le cadre des Travaux Dirigés (TD) du cours de Framework Mobile (Flutter) de l'EPSI/WIS (Année 2025-2026 S1).
 
-**Pizzeria** est une application mobile développée avec Flutter qui vise à offrir une solution complète de commande en ligne pour les clients, couplée à un outil de gestion pour l'équipe du restaurant.
+L'objectif principal est de maîtriser les fondamentaux de Flutter, de la gestion des widgets et de l'état local/global, jusqu'à l'intégration d'un Web Service (API REST).
 
-Ce projet met en œuvre les bonnes pratiques de développement Flutter, l'intégration backend (à spécifier), et une interface utilisateur moderne et intuitive.
+🚀 Fonctionnalités Implémentées (TD1 à TD5)
 
-## ✨ Fonctionnalités Clés
+L'application permet aux utilisateurs de :
 
-* **🛒 Côté Client (Utilisateur) :**
-    * Navigation intuitive dans le menu (pizzas, boissons, desserts).
-    * Système de panier et de personnalisation des commandes.
-    * Gestion des comptes utilisateurs et historique des commandes.
-    * Paiement sécurisé (à implémenter : Stripe, PayPal, etc.).
-    * Suivi de commande en temps réel.
-* **⚙️ Côté Administrateur (Gestionnaire) :**
-    * Tableau de bord pour visualiser les commandes en cours.
-    * Mise à jour facile du statut des commandes (En préparation, Prête, Livrée).
-    * Gestion du menu et des prix.
+Parcourir la liste des pizzas disponibles.
 
-## 💻 Technologies Utilisées
+Visualiser le détail de chaque pizza.
 
-* **Framework :** Flutter (Dart)
-* **Gestion d'État :** (Ex : Provider, Riverpod, BLoC - *à spécifier*)
-* **Base de Données / Backend :** (Ex : Firebase, Supabase, API REST personnalisée - *à spécifier*)
-* **Tests :** (Ex : Tests unitaires, Widgets tests)
+Personnaliser la pizza (choix de la pâte, de la taille et de la sauce).
 
-## 🚀 Démarrage du Projet (Setup Local)
+Calculer le prix total en temps réel en fonction des options.
 
-Pour exécuter ce projet sur votre machine, suivez les étapes ci-dessous :
+Ajouter des pizzas configurées au panier.
 
-### Prérequis
+Afficher le contenu du panier avec le calcul des totaux (HT, TVA, TTC).
 
-* Flutter SDK (Version X.X.X - *à spécifier*)
-* Dart SDK
-* Un IDE (VS Code ou Android Studio) avec les plugins Flutter.
+Charger les données (pizzas et images) dynamiquement depuis un Web Service (API).
 
-### Installation
+🛠️ Stack Technique
 
-1.  **Clonez le dépôt :**
-    ```bash
-    git clone [https://github.com/Riko-pnj/Pizzeria.git](https://github.com/Riko-pnj/Pizzeria.git)
-    ```
-2.  **Naviguez vers le dossier du projet :**
-    ```bash
-    cd Pizzeria
-    ```
-3.  **Installez les dépendances :**
-    ```bash
-    flutter pub get
-    ```
-4.  **Lancez l'application sur un émulateur ou un appareil connecté :**
-    ```bash
-    flutter run
-    ```
+Framework : Flutter (Langage Dart)
 
-## 🤝 Contribution
+Version Dart : 3.9.2+
 
-Les contributions sont les bienvenues ! Si vous trouvez un bug ou souhaitez proposer une amélioration, n'hésitez pas à :
-1.  Créer une **Issue** pour décrire le problème ou la fonctionnalité.
-2.  Cloner le dépôt et créer une **Pull Request** avec vos modifications.
+Version Flutter : 3.35+
 
-## 📝 Licence
+Gestion des Dépendances : Package http pour les requêtes API (TD5).
 
-Ce projet est sous la licence [Ex : MIT]. (Ajoutez le fichier `LICENSE` séparément si vous en utilisez un).
+Source de Données : Web Service (simulé) en JSON (TD5).
 
-## 📧 Contact
+📈 Progression des Travaux Dirigés
 
-Pour toute question ou information supplémentaire, vous pouvez contacter :
-* **[Votre Nom/Pseudo]** - [Lien vers votre profil GitHub ou E-mail]
+Voici un récapitulatif des objectifs et des concepts clés introduits à chaque étape du projet :
+
+TD1 : Introduction et Structure de Base
+
+Objectif : Création du projet et mise en place de la structure de navigation.
+
+Concepts Clés :
+
+MaterialApp, Scaffold, AppBar.
+
+Utilisation des widgets de base (Container, Column, Row).
+
+Gestion des assets (images locales).
+
+TD2 : Affichage de la Liste des Pizzas
+
+Objectif : Créer le modèle de données Pizza et afficher une liste statique.
+
+Concepts Clés :
+
+Création des classes Modèles (Pizza).
+
+StatelessWidget et StatefulWidget (pour la page de détails future).
+
+ListView.builder pour construire des listes performantes.
+
+Mise en page complexe (Row, Column, Expanded, Card).
+
+TD3 : Détail et Personnalisation
+
+Objectif : Créer l'écran de détails, gérer les options et calculer le prix dynamique.
+
+Concepts Clés :
+
+Passage de paramètres via le constructeur.
+
+Utilisation de DropdownButton pour les choix d'options.
+
+Gestion de l'état local (setState) pour rafraîchir le prix total.
+
+Utilisation de Getters (pizza.total) pour la logique de calcul.
+
+TD4 : Le Panier (Gestion d'État Global)
+
+Objectif : Implémenter l'objet Cart pour la gestion de l'état global et créer l'écran du panier.
+
+Concepts Clés :
+
+Stratégie de Passage par Paramètre pour l'état (panier).
+
+Création du modèle Cart.
+
+Callback (Function) pour forcer le rafraîchissement des widgets parents.
+
+Affichage structuré des données de calcul (Table, TableRow) dans l'écran Panier.
+
+TD5 : Intégration d'un Web Service (API)
+
+Objectif : Remplacer les données statiques par une récupération asynchrone via HTTP.
+
+Concepts Clés :
+
+Asynchronisme : Utilisation des mots-clés async et await.
+
+Factory Constructor : Pizza.fromJson pour désérialiser le JSON.
+
+Gestion API : Création de la classe PizzaApi (utilisation du package http).
+
+Affichage Asynchrone : Le widget FutureBuilder pour gérer les états de chargement (waiting, error, hasData).
+
+Images Réseau : Remplacement de Image.asset par Image.netw
