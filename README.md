@@ -1,6 +1,6 @@
 🍕 Pizzeria App - Application Mobile Flutter
 
-Ce projet a été développé dans le cadre des Travaux Dirigés (TD) du cours de Framework Mobile (Flutter) de l'EPSI/WIS (Année 2025-2026 S1).
+Ce projet a été développé dans le cadre des Travaux Dirigés (TD) du cours de Framework Mobile (Flutter) de l'EPSI/WIS (Année 2025-2026 SN2).
 
 L'objectif principal est de maîtriser les fondamentaux de Flutter, de la gestion des widgets et de l'état local/global, jusqu'à l'intégration d'un Web Service (API REST).
 
